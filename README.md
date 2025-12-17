@@ -92,7 +92,7 @@ FNP-Sales-Analysis/
 
 1. **Download the Repository**
    ```bash
-   git clone https://github.com/yourusername/FNP-Sales-Analysis.git
+   git clone https://github.com/lileshwar-mahajan/FNP-Sales-Analysis.git
    ```
 
 2. **Open the Excel File**
